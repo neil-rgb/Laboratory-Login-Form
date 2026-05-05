@@ -1,0 +1,38 @@
+body {
+    font-family: Arial;
+    background-color: #d8d8d8;
+}
+
+form {
+    background-color: rgb(255, 255, 255);
+    width: 250px;
+    padding: 20px;
+    margin: 100px auto;
+    
+}
+
+h2 {
+    text-align: center;
+}
+
+input {
+    width: 95%;
+    padding: 5px;
+    margin-bottom: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 5px;
+}
+
+small {
+    color: red;
+    font-size: 85%;
+}
+
+#message {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 85%;
+}
